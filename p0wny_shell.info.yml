@@ -1,0 +1,7 @@
+name: p0wny-shell
+type: module
+description: "Packages p0wny-shell for local, educational use only :)"
+core_version_requirement: ^9 || ^10
+package: Custom (Lab)
+php: ^8.0
+

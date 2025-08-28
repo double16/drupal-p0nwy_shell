@@ -1,0 +1,8 @@
+p0wny_shell.shell:
+  path: '/p0wny-shell'
+  defaults:
+    _controller: '\Drupal\p0wny_shell\Controller\P0wnyController::shell'
+    _title: 'p0wny-shell'
+  requirements:
+    _access: 'TRUE'
+
